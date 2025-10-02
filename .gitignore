@@ -1,0 +1,6 @@
+README.md
+package-lock.json
+solution/
+node_modules/
+.DS_Store
+backend/.env
